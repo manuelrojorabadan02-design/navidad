@@ -1,0 +1,30 @@
+version: "3.8"
+services:
+  db:
+    image: postgres:15
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: christmas_user
+      POSTGRES_PASSWORD: changeme123
+      POSTGRES_DB: christmas_db
+    ports:
+      - "5432:5432"   # puerto por defecto obligatorio
+    volumes:
+      - db_data:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+  web:
+    build: ./web
+    restart: unless-stopped
+    depends_on:
+      - db
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - DB_HOST=db
+      - DB_PORT=5432
+      - DB_USER=christmas_user
+      - DB_PASSWORD=changeme123
+      - DB_NAME=christmas_db
+volumes:
+  db_data:

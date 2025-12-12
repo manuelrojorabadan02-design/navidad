@@ -1,0 +1,51 @@
+:root{
+  --bg:#0b1020;
+  --card:#0f1724;
+  --accent:#ff4d4d;
+  --green:#2ecc71;
+  --text:#f6f7fb;
+  --muted:#b7c0d6;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,#021428 0%, #071530 50%);color:var(--text);}
+
+.site-header{padding:24px;text-align:center;position:relative}
+.menu{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto}
+.menu .logo{font-weight:700}
+.menu ul{list-style:none;margin:0;padding:0;display:flex;gap:16px}
+.menu a{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:6px}
+.menu a:hover{background:rgba(255,255,255,0.03)}
+
+.hero{font-size:2.2rem;margin:14px 0}
+.subtitle{color:var(--muted);margin-top:0}
+
+/* cards / table */
+.cards{max-width:1100px;margin:20px auto;padding:18px}
+.table-wrap{background:linear-gradient(180deg, rgba(255,255,255,0.03), transparent);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.45)}
+table{width:100%;border-collapse:collapse;font-size:0.95rem}
+thead th{background:linear-gradient(90deg,#0b3b1b,#0b1b3b);padding:12px;color:#fff;text-align:left;border-bottom:2px solid rgba(255,255,255,0.05)}
+tbody td{padding:12px;border-bottom:1px dashed rgba(255,255,255,0.03);color:var(--muted)}
+tbody tr:hover td{background:rgba(255,255,255,0.02);color:var(--text)}
+.price{font-weight:700;color:var(--green)}
+.date{font-style:italic;color:var(--muted)}
+
+/* footer */
+.site-footer{text-align:center;padding:24px;color:var(--muted);margin-top:28px}
+
+/* festive lights */
+.lights{position:fixed;left:0;right:0;top:0;height:80px;pointer-events:none;background:
+  radial-gradient(circle at 10% 50%, rgba(255,200,50,0.12), transparent 30%),
+  radial-gradient(circle at 30% 40%, rgba(255,80,80,0.10), transparent 30%),
+  radial-gradient(circle at 50% 60%, rgba(80,220,120,0.10), transparent 30%),
+  radial-gradient(circle at 70% 30%, rgba(120,180,255,0.08), transparent 30%);}
+.lights::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg, rgba(255,255,255,0.02), transparent);}
+
+/* snow canvas */
+#snow-canvas{position:fixed;left:0;right:0;top:0;bottom:0;pointer-events:none;z-index:5}
+
+/* responsive */
+@media (max-width:700px){
+  .menu{flex-direction:column;gap:12px}
+  .hero{font-size:1.6rem}
+}

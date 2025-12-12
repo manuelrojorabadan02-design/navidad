@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Regalos Navideños 🎄</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="lights" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="menu">
+      <div class="logo">🎄 Christmas Gifts</div>
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#regalos">Regalos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <h1 class="hero">Mercadillo Navideño — Regalos y Sorpresas</h1>
+    <p class="subtitle">Encuentra ideas y administra la lista de regalos</p>
+  </header>
+
+  <main>
+    <section id="regalos" class="cards">
+      <h2>Lista de Regalos</h2>
+      <div class="table-wrap" id="table-container">
+        <!-- tabla se inyecta por JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="site-footer">
+    <p>Hecho con ❤️ y purpurina por el equipo navideño.</p>
+    <p>© 2025 Christmas App</p>
+  </footer>
+
+  <canvas id="snow-canvas" class="snow"></canvas>
+  <script src="/app.js"></script>
+</body>
+</html>
